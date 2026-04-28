@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../FeatureFlagAppDemoTest/FeatureFlagAppDemoTest.csproj" Id="971149be-3b66-4c55-952a-8cb2a8a42acc" />
+  <Project Path="FeatureFlagAppDemo.csproj" />
+</Solution>
